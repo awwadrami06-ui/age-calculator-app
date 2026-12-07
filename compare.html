@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مقارنة الأعمار</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="compare.js" defer></script>
+<body class="inner-page">
+
+    <header class="app-header">
+        <h1>مقارنة الأعمار 👥</h1>
+        <p>اكتشف فرق العمر بين شخصين</p>
+    </header>
+
+    <main class="age-container">
+
+        <div class="input-card">
+            <h2>الشخص الأول</h2>
+
+            <label for="personOneName">اسم الشخص الأول</label>
+            <input type="text" id="personOneName"
+                placeholder="اكتب الاسم">
+
+            <label for="personOneDate">تاريخ الميلاد</label>
+            <input type="date" id="personOneDate">
+        </div>
+
+        <div class="input-card">
+            <h2>الشخص الثاني</h2>
+
+            <label for="personTwoName">اسم الشخص الثاني</label>
+            <input type="text" id="personTwoName"
+                placeholder="اكتب الاسم">
+
+            <label for="personTwoDate">تاريخ الميلاد</label>
+            <input type="date" id="personTwoDate">
+        </div>
+
+        <div class="input-card">
+            <button id="compareButton">
+                قارن الأعمار
+            </button>
+        </div>
+
+        <div class="result-card">
+            <h2>نتيجة المقارنة</h2>
+
+            <p id="compareResult">
+                ستظهر نتيجة المقارنة هنا
+            </p>
+        </div>
+
+        <a href="index.html" class="back-link">
+            العودة إلى الصفحة الرئيسية
+        </a>
+
+    </main>
+
+</body>
+</html>

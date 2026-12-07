@@ -1,0 +1,254 @@
+
+:root {
+    --primary: #176B52;
+    --yellow: #FFD60A;
+    --white: #FFFFFF;
+    --background: #F5F6F3;
+    --dark-green: #183D32;
+    --text-muted: #61766D;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px 18px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* الصفحة الرئيسية */
+
+.home-page {
+    background-color: var(--primary);
+}
+
+.home-page .app-header h1 {
+    color: var(--white);
+}
+
+.home-page .app-header p {
+    color: #E0EEE8;
+}
+
+.home-page footer {
+    color: #E0EEE8;
+}
+
+/* الصفحات الداخلية */
+
+.inner-page {
+    background-color: var(--background);
+}
+
+/* رأس التطبيق */
+
+.app-header {
+    margin-top: 35px;
+    margin-bottom: 45px;
+}
+
+.app-header h1 {
+    color: var(--primary);
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.app-header p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* البطاقات الرئيسية */
+
+.tools-container {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.tool-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    padding: 20px 15px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: right;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 4px 12px rgba(24, 61, 50, 0.12);
+    transition: transform 0.2s;
+}
+
+.tool-card:active {
+    transform: scale(0.98);
+}
+
+.tool-icon {
+    font-size: 35px;
+}
+
+.tool-info {
+    flex: 1;
+}
+
+.tool-info h2 {
+    color: var(--dark-green);
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+.tool-info p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.arrow {
+    color: var(--primary);
+    font-size: 30px;
+}
+
+/* صفحة حاسبة العمر */
+
+.age-container {
+    max-width: 500px;
+    margin: auto;
+}
+
+.input-card,
+.result-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(24, 61, 50, 0.08);
+}
+
+.input-card label {
+    display: block;
+    color: var(--dark-green);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.input-card input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #E4EBE6;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background-color: var(--background);
+    color: var(--dark-green);
+}
+
+/* الأزرار */
+
+.input-card button {
+    width: 100%;
+    background-color: var(--yellow);
+    color: var(--dark-green);
+    border: none;
+    border-radius: 30px;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.input-card button:active {
+    transform: scale(0.98);
+}
+
+/* نتيجة العمر */
+
+.result-card h2 {
+    color: var(--primary);
+    font-size: 20px;
+}
+
+#result {
+    color: var(--dark-green);
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* العودة للرئيسية */
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* أسفل الصفحة */
+
+footer {
+    margin-top: 45px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* تنسيق قائمة اختيار الشخص */
+
+.input-card select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #E4EBE6;
+    border-radius: 10px;
+    font-size: 17px;
+    background-color: var(--background);
+    color: var(--dark-green);
+    margin-top: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* بطاقات الرسائل */
+
+.message-card {
+    background-color: var(--background);
+    color: var(--dark-green);
+    border: 1px solid #E4EBE6;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 14px;
+    text-align: right;
+    line-height: 1.8;
+    font-size: 16px;
+    box-shadow: 0 3px 8px rgba(24, 61, 50, 0.06);
+}
+.message-card button {
+    background-color: var(--yellow);
+    color: var(--dark-green);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+}
+.privacy-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.privacy-footer a {
+    color: var(--white);
+    text-decoration: underline;
+    font-size: 15px;
+}

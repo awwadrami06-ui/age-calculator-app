@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مكتبة الرسائل</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="messages.js" defer></script>
+<body class="inner-page">
+
+    <header class="app-header">
+        <h1>💌 مكتبة الرسائل</h1>
+        <p>اختر الشخص لتجد رسالة جميلة له</p>
+    </header>
+
+    <main class="age-container">
+
+        <div class="input-card">
+
+            <h2>لمن تريد إرسال رسالة؟</h2>
+
+            <label for="personSelect">
+                اختر الشخص
+            </label>
+
+            <select id="personSelect">
+
+                <option value="">اختر الشخص</option>
+
+                <option value="father">الأب</option>
+                <option value="mother">الأم</option>
+                <option value="husband">الزوج</option>
+                <option value="wife">الزوجة</option>
+                <option value="son">الابن</option>
+                <option value="daughter">الابنة</option>
+                <option value="brother">الأخ</option>
+                <option value="sister">الأخت</option>
+
+                <option value="grandfather">الجد</option>
+                <option value="grandmother">الجدة</option>
+
+                <option value="uncle">العم</option>
+                <option value="aunt_father">العمة</option>
+                <option value="maternal_uncle">الخال</option>
+                <option value="maternal_aunt">الخالة</option>
+
+                <option value="cousin_father">ابن العم</option>
+                <option value="female_cousin_father">ابنة العم</option>
+                <option value="cousin_aunt">ابن العمة</option>
+                <option value="female_cousin_aunt">ابنة العمة</option>
+                <option value="cousin_maternal_uncle">ابن الخال</option>
+                <option value="female_cousin_maternal_uncle">ابنة الخال</option>
+                <option value="cousin_maternal_aunt">ابن الخالة</option>
+                <option value="female_cousin_maternal_aunt">ابنة الخالة</option>
+
+                <option value="best_friend">أفضل صديق</option>
+                <option value="friend">الصديق</option>
+                <option value="female_friend">الصديقة</option>
+
+                <option value="work_colleague">زميل العمل</option>
+                <option value="female_work_colleague">زميلة العمل</option>
+
+                <option value="teacher">المعلم</option>
+                <option value="female_teacher">المعلمة</option>
+
+            </select>
+
+        </div>
+
+        <div class="result-card">
+
+            <h2>الرسائل الجاهزة</h2>
+
+            <div id="messagesResult">
+    اختر الشخص لتظهر الرسائل المناسبة له
+            </div>
+        </div>
+
+        <a href="index.html" class="back-link">
+            العودة إلى الصفحة الرئيسية
+        </a>
+
+    </main>
+<script src="messages.js" defer></script>
+</body>
+</html>
